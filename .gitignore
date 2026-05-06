@@ -1,0 +1,17 @@
+# Dossiers générés automatiquement par Unity (inutile de les sauvegarder)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Fichiers Visual Studio
+.vs/
+*.csproj
+*.sln
+
+# Fichiers OS
+.DS_Store
+Thumbs.db
